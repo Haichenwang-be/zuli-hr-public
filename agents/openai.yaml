@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zuli HR | Édition publique"
+  short_description: "Anticiper les échéances RH et vérifier les dossiers"
+  default_prompt: "Utilise $zuli-hr-public pour contrôler mes exports RH et repérer les dossiers à vérifier avant la prochaine prise de poste."
